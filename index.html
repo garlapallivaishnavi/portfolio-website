@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaishnavi | Aspiring Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar glass">
+        <div class="logo">Vaishnavi.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero fade-in">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="gradient-text">Vaishnavi</span> 👋</h1>
+                <p class="subtitle">An Aspiring Full-Stack Developer</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary-btn">View My Work</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="fade-in">
+            <h2 class="section-title">About Me</h2>
+            <div class="glass-card about-card">
+                <p>I am a computer science student passionate about building projects. I love exploring new technologies
+                    and crafting beautiful, performant web applications that provide a stellar user experience. When I'm
+                    not coding, I'm constantly learning and seeking out new challenges to solve.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="fade-in">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid" id="projects-container">
+                <!-- Projects will be mapped here dynamically via script.js -->
+                <div class="glass-card project-card skeleton">
+                    <div class="skeleton-img"></div>
+                    <div class="skeleton-text title"></div>
+                    <div class="skeleton-text p"></div>
+                </div>
+                <div class="glass-card project-card skeleton">
+                    <div class="skeleton-img"></div>
+                    <div class="skeleton-text title"></div>
+                    <div class="skeleton-text p"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="fade-in">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-container glass-card">
+                <div class="skill-tag">HTML</div>
+                <div class="skill-tag">CSS</div>
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">C</div>
+                <div class="skill-tag">Java</div>
+                <div class="skill-tag">DSA</div>
+                <div class="skill-tag">Etc.</div>
+            </div>
+        </section>
+
+        <section id="contact" class="fade-in">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="glass-card contact-card">
+                <p>Feel free to reach out for collaborations or just a friendly chat!</p>
+                <a href="mailto:your@email.com" class="btn primary-btn">Say Hello 👋</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Vaishnavi. All rights reserved.</p>
+        <p class="built-with">Built with HTML, CSS, Vanilla JS & Express</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
